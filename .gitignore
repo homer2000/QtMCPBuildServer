@@ -1,0 +1,97 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# Qt qmake build directories (e.g., Desktop_Qt_5_15_2_GCC_64bit-Debug)
+*-Debug/
+*-Release/
+*-RelWithDebInfo/
+*-MinSizeRel/
+
+# IDE and editor files
+.vscode/
+.idea/
+.qtcreator/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Compiled object files
+*.o
+*.obj
+*.slo
+*.lo
+*.ko
+*.mod.*
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Qt-specific files
+*.pro.user
+*.pro.shared
+*.cmakecache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.m4
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Qt Creator specific
+*.qmlcache
+qmlcache/*.cpp
+
+# MOC files (Meta-Object Compiler)
+moc_*.cpp
+moc_*.h
+
+# UI files (User Interface)
+ui_*.h
+
+# Resource files
+qrc_*.cpp
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Coverage files
+*.gcda
+*.gcno
+*.gcov
+
+# Package files
+*.dmg
+*.pkg

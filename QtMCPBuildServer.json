@@ -1,0 +1,35 @@
+{
+  "server_version": "1.0.0",
+  "kits": [
+    {
+      "kit_id":        "qt5_gcc_linux_x64",
+      "qt_version":    "5.15.2",
+      "architecture":  "x86_64",
+      "display_name":  "Qt 5.15.2 (GCC Linux x86_64)",
+      "qmake":         "/opt/Qt/5.15.2/gcc_64/bin/qmake",
+      "make":          "/usr/bin/make",
+      "compiler":      "/usr/bin/g++",
+      "compiler_name": "GCC 13.3.0"
+    },
+    {
+      "kit_id":        "qt6_gcc_linux_x64",
+      "qt_version":    "6.5.1",
+      "architecture":  "x86_64",
+      "display_name":  "Qt 6.5.1 (GCC Linux x86_64)",
+      "qmake":         "/opt/Qt/6.5.1/gcc_64/bin/qmake",
+      "make":          "/usr/bin/make",
+      "compiler":      "/usr/bin/g++",
+      "compiler_name": "GCC 13.3.0"
+    },
+        {
+      "kit_id":        "qt6_gcc_linux_x64",
+      "qt_version":    "6.7.2",
+      "architecture":  "x86_64",
+      "display_name":  "Qt 6.7.2 (GCC Linux x86_64)",
+      "qmake":         "/opt/Qt/6.7.2/gcc_64/bin/qmake",
+      "make":          "/usr/bin/make",
+      "compiler":      "/usr/bin/g++",
+      "compiler_name": "GCC 13.3.0"
+    }
+  ]
+}
